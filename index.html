@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Wanderly Travels - handpicked tour packages across India and Asia with day-by-day itineraries and easy booking.">
+  <title>Wanderly Travels | Tour Packages &amp; Holidays</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="site-header" id="home">
+    <div class="container header-inner">
+      <a class="brand" href="#home">
+        <img src="images/logo.svg" alt="Wanderly Travels logo" width="40" height="40">
+        <span>Wanderly Travels</span>
+      </a>
+
+      <!-- Mobile menu toggle (CSS only, checkbox trick) -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-btn" aria-label="Open or close the navigation menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li class="has-dropdown">
+            <a href="#packages" aria-haspopup="true">Packages &#9662;</a>
+            <ul class="dropdown">
+              <li><a href="#packages">Mountains</a></li>
+              <li><a href="#packages">Beaches</a></li>
+              <li><a href="#packages">Culture &amp; Heritage</a></li>
+            </ul>
+          </li>
+          <li><a href="#itinerary">Itinerary</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a class="btn btn-small" href="#inquiry">Book Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO BANNER ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-img" src="images/hero-banner.svg" alt="Sunset over layered green mountains" width="1600" height="700">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Explore &bull; Dream &bull; Discover</p>
+        <h1 id="hero-title">Your Next Adventure Starts Here</h1>
+        <p class="tagline">Handpicked tour packages, friendly local guides and unforgettable memories &mdash; all at honest prices.</p>
+        <div class="hero-buttons">
+          <a class="btn" href="#packages">View Packages</a>
+          <a class="btn btn-outline" href="#inquiry">Plan My Trip</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ QUICK STATS ============ -->
+    <section class="stats" aria-label="Our achievements">
+      <div class="container stats-grid">
+        <div><strong>12,000+</strong><span>Happy Travellers</span></div>
+        <div><strong>50+</strong><span>Destinations</span></div>
+        <div><strong>10 yrs</strong><span>Of Experience</span></div>
+        <div><strong>4.8 / 5</strong><span>Average Rating</span></div>
+      </div>
+    </section>
+
+    <!-- ============ WHY CHOOSE US ============ -->
+    <section class="section" aria-labelledby="why-title">
+      <div class="container">
+        <header class="section-head">
+          <h2 id="why-title">Why Travel With Us</h2>
+          <p>Everything you need for a stress-free holiday, in one place.</p>
+        </header>
+        <ul class="features">
+          <li class="card feature">
+            <span class="icon" aria-hidden="true">&#128176;</span>
+            <h3>Best Price Promise</h3>
+            <p>Clear pricing with no hidden charges. Hotels, meals and transfers are included.</p>
+          </li>
+          <li class="card feature">
+            <span class="icon" aria-hidden="true">&#129517;</span>
+            <h3>Local Expert Guides</h3>
+            <p>Our guides know every hidden cafe, viewpoint and shortcut in their hometown.</p>
+          </li>
+          <li class="card feature">
+            <span class="icon" aria-hidden="true">&#128737;</span>
+            <h3>Safe &amp; Secure</h3>
+            <p>Verified hotels, insured trips and 24x7 phone support during your journey.</p>
+          </li>
+          <li class="card feature">
+            <span class="icon" aria-hidden="true">&#9999;</span>
+            <h3>Flexible Plans</h3>
+            <p>Change dates or customise your itinerary with free rescheduling up to 7 days before.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PACKAGES (sidebar filters + grid) ============ -->
+    <section class="section section-alt" id="packages" aria-labelledby="pkg-title">
+      <div class="container">
+        <header class="section-head">
+          <h2 id="pkg-title">Popular Tour Packages</h2>
+          <p>Pick a destination that matches your mood and budget.</p>
+        </header>
+
+        <div class="packages-layout">
+
+          <!-- Sidebar filters (visual only - no JavaScript) -->
+          <aside class="filters" aria-label="Package filters">
+            <h3>Filter Packages</h3>
+            <form action="#" onsubmit="return false">
+              <fieldset>
+                <legend>Trip Type</legend>
+                <label><input type="checkbox" checked> Mountains</label>
+                <label><input type="checkbox" checked> Beaches</label>
+                <label><input type="checkbox" checked> Heritage</label>
+              </fieldset>
+
+              <fieldset>
+                <legend>Duration</legend>
+                <label><input type="radio" name="duration" checked> Any</label>
+                <label><input type="radio" name="duration"> 3 - 4 days</label>
+                <label><input type="radio" name="duration"> 5 - 7 days</label>
+              </fieldset>
+
+              <label class="select-label" for="budget">Budget</label>
+              <select id="budget" name="budget">
+                <option>Any budget</option>
+                <option>Under &#8377;15,000</option>
+                <option>&#8377;15,000 - &#8377;25,000</option>
+                <option>Above &#8377;25,000</option>
+              </select>
+
+              <button class="btn btn-block" type="submit">Apply Filters</button>
+            </form>
+          </aside>
+
+          <!-- Package cards (CSS Grid) -->
+          <div class="card-grid">
+
+            <article class="card package">
+              <div class="card-img">
+                <img src="images/package-manali.svg" alt="Snow-capped mountains above a green valley in Manali" width="800" height="520" loading="lazy">
+                <span class="badge">Best Seller</span>
+              </div>
+              <div class="card-body">
+                <h3>Magical Manali</h3>
+                <p class="meta">5 Days / 4 Nights &bull; Himachal Pradesh</p>
+                <ul class="tick-list">
+                  <li>Solang Valley &amp; Rohtang Pass</li>
+                  <li>Hotel stay with breakfast</li>
+                  <li>Airport pickup &amp; drop</li>
+                </ul>
+                <div class="card-foot">
+                  <p class="price">&#8377;18,999 <small>/ person</small></p>
+                  <a class="btn btn-small" href="#inquiry">Enquire</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card package">
+              <div class="card-img">
+                <img src="images/package-goa.svg" alt="Orange sunset over a sandy Goa beach with a palm tree" width="800" height="520" loading="lazy">
+                <span class="badge">Hot Deal</span>
+              </div>
+              <div class="card-body">
+                <h3>Sunny Goa Escape</h3>
+                <p class="meta">4 Days / 3 Nights &bull; Goa</p>
+                <ul class="tick-list">
+                  <li>North &amp; South Goa sightseeing</li>
+                  <li>Sunset cruise on Mandovi</li>
+                  <li>Beach resort stay</li>
+                </ul>
+                <div class="card-foot">
+                  <p class="price">&#8377;12,499 <small>/ person</small></p>
+                  <a class="btn btn-small" href="#inquiry">Enquire</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card package">
+              <div class="card-img">
+                <img src="images/package-kerala.svg" alt="Calm green backwaters of Kerala at sunrise" width="800" height="520" loading="lazy">
+              </div>
+              <div class="card-body">
+                <h3>Kerala Backwaters</h3>
+                <p class="meta">6 Days / 5 Nights &bull; Kerala</p>
+                <ul class="tick-list">
+                  <li>Alleppey houseboat night</li>
+                  <li>Munnar tea gardens</li>
+                  <li>Ayurvedic spa session</li>
+                </ul>
+                <div class="card-foot">
+                  <p class="price">&#8377;22,500 <small>/ person</small></p>
+                  <a class="btn btn-small" href="#inquiry">Enquire</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card package">
+              <div class="card-img">
+                <img src="images/package-jaipur.svg" alt="Golden desert dunes and a palace silhouette near Jaipur" width="800" height="520" loading="lazy">
+                <span class="badge">Heritage</span>
+              </div>
+              <div class="card-body">
+                <h3>Royal Rajasthan</h3>
+                <p class="meta">5 Days / 4 Nights &bull; Jaipur &amp; Jodhpur</p>
+                <ul class="tick-list">
+                  <li>Amber Fort &amp; City Palace</li>
+                  <li>Camel safari at sunset</li>
+                  <li>Heritage haveli stay</li>
+                </ul>
+                <div class="card-foot">
+                  <p class="price">&#8377;19,750 <small>/ person</small></p>
+                  <a class="btn btn-small" href="#inquiry">Enquire</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card package">
+              <div class="card-img">
+                <img src="images/package-ladakh.svg" alt="Rocky brown peaks of Ladakh under a warm sky" width="800" height="520" loading="lazy">
+                <span class="badge">Adventure</span>
+              </div>
+              <div class="card-body">
+                <h3>Leh Ladakh Ride</h3>
+                <p class="meta">7 Days / 6 Nights &bull; Ladakh</p>
+                <ul class="tick-list">
+                  <li>Pangong Lake &amp; Nubra Valley</li>
+                  <li>Oxygen-safe, expert-led trip</li>
+                  <li>Camps &amp; hotel stays</li>
+                </ul>
+                <div class="card-foot">
+                  <p class="price">&#8377;29,999 <small>/ person</small></p>
+                  <a class="btn btn-small" href="#inquiry">Enquire</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card package">
+              <div class="card-img">
+                <img src="images/package-bali.svg" alt="Turquoise sea and a palm-lined beach in Bali" width="800" height="520" loading="lazy">
+                <span class="badge">International</span>
+              </div>
+              <div class="card-body">
+                <h3>Beautiful Bali</h3>
+                <p class="meta">6 Days / 5 Nights &bull; Indonesia</p>
+                <ul class="tick-list">
+                  <li>Ubud temples &amp; rice terraces</li>
+                  <li>Nusa Penida island day trip</li>
+                  <li>Flights not included</li>
+                </ul>
+                <div class="card-foot">
+                  <p class="price">&#8377;38,900 <small>/ person</small></p>
+                  <a class="btn btn-small" href="#inquiry">Enquire</a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ITINERARY (CSS-only tabs) ============ -->
+    <section class="section" id="itinerary" aria-labelledby="iti-title">
+      <div class="container">
+        <header class="section-head">
+          <h2 id="iti-title">Sample Itinerary: Sunny Goa Escape</h2>
+          <p>Click a day to see what is planned. Every package comes with a detailed plan like this.</p>
+        </header>
+
+        <div class="tabs">
+          <input type="radio" name="days" id="day1" checked>
+          <input type="radio" name="days" id="day2">
+          <input type="radio" name="days" id="day3">
+          <input type="radio" name="days" id="day4">
+
+          <div class="tab-labels" role="group" aria-label="Choose a day">
+            <label for="day1">Day 1</label>
+            <label for="day2">Day 2</label>
+            <label for="day3">Day 3</label>
+            <label for="day4">Day 4</label>
+          </div>
+
+          <div class="tab-panels">
+            <article class="panel panel-1">
+              <h3>Day 1 &ndash; Arrival &amp; Beach Evening</h3>
+              <ul class="timeline">
+                <li><strong>10:00 AM</strong> Pickup from Goa airport and hotel check-in</li>
+                <li><strong>01:00 PM</strong> Welcome lunch with Goan fish curry</li>
+                <li><strong>05:00 PM</strong> Relax at Calangute Beach</li>
+                <li><strong>08:00 PM</strong> Dinner at a beach shack</li>
+              </ul>
+            </article>
+            <article class="panel panel-2">
+              <h3>Day 2 &ndash; North Goa Tour</h3>
+              <ul class="timeline">
+                <li><strong>09:00 AM</strong> Breakfast and drive to Fort Aguada</li>
+                <li><strong>12:00 PM</strong> Baga &amp; Anjuna beach hopping</li>
+                <li><strong>04:00 PM</strong> Optional water sports</li>
+                <li><strong>07:00 PM</strong> Saturday night market (seasonal)</li>
+              </ul>
+            </article>
+            <article class="panel panel-3">
+              <h3>Day 3 &ndash; South Goa &amp; Heritage</h3>
+              <ul class="timeline">
+                <li><strong>09:30 AM</strong> Visit Basilica of Bom Jesus and Se Cathedral</li>
+                <li><strong>01:00 PM</strong> Lunch in Old Goa</li>
+                <li><strong>03:00 PM</strong> Palolem &amp; Colva beaches</li>
+                <li><strong>06:30 PM</strong> Sunset cruise on the Mandovi river</li>
+              </ul>
+            </article>
+            <article class="panel panel-4">
+              <h3>Day 4 &ndash; Shopping &amp; Departure</h3>
+              <ul class="timeline">
+                <li><strong>09:00 AM</strong> Breakfast and hotel check-out</li>
+                <li><strong>10:30 AM</strong> Souvenir shopping at Panjim market</li>
+                <li><strong>01:00 PM</strong> Drop at the airport</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section class="section section-alt" id="reviews" aria-labelledby="rev-title">
+      <div class="container">
+        <header class="section-head">
+          <h2 id="rev-title">What Our Travellers Say</h2>
+          <p>Real stories from real customers.</p>
+        </header>
+
+        <div class="reviews-grid">
+          <article class="card review">
+            <p class="stars" aria-label="Rated 5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+            <blockquote>
+              <p>&ldquo;Our Manali trip was perfectly planned. The hotel was cosy and the driver was very friendly. We would book again!&rdquo;</p>
+            </blockquote>
+            <footer class="reviewer">
+              <span class="avatar" aria-hidden="true">AS</span>
+              <div><strong>Aarav Sharma</strong><br><small>Delhi &bull; Manali, 2025</small></div>
+            </footer>
+          </article>
+
+          <article class="card review">
+            <p class="stars" aria-label="Rated 5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+            <blockquote>
+              <p>&ldquo;The Kerala houseboat was the highlight of our honeymoon. Great food, great views, and zero stress.&rdquo;</p>
+            </blockquote>
+            <footer class="reviewer">
+              <span class="avatar" aria-hidden="true">PN</span>
+              <div><strong>Priya Nair</strong><br><small>Pune &bull; Kerala, 2025</small></div>
+            </footer>
+          </article>
+
+          <article class="card review">
+            <p class="stars" aria-label="Rated 4 out of 5">&#9733;&#9733;&#9733;&#9733;&#9734;</p>
+            <blockquote>
+              <p>&ldquo;Good value for money. The Goa itinerary had a nice balance of sightseeing and free time for our family.&rdquo;</p>
+            </blockquote>
+            <footer class="reviewer">
+              <span class="avatar" aria-hidden="true">RK</span>
+              <div><strong>Rohan Kapoor</strong><br><small>Mumbai &bull; Goa, 2024</small></div>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ (accordion using details/summary) ============ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container narrow">
+        <header class="section-head">
+          <h2 id="faq-title">Frequently Asked Questions</h2>
+        </header>
+
+        <details class="accordion" open>
+          <summary>How do I book a package?</summary>
+          <p>Fill in the inquiry form below or call us. Our team will confirm availability and send you a payment link within 24 hours.</p>
+        </details>
+        <details class="accordion">
+          <summary>Can I customise my itinerary?</summary>
+          <p>Yes! Every package can be modified. Tell us your interests, hotel preference and budget in the form and we will do the rest.</p>
+        </details>
+        <details class="accordion">
+          <summary>What is your cancellation policy?</summary>
+          <p>Free cancellation up to 15 days before departure. After that, charges apply based on how close the travel date is.</p>
+        </details>
+        <details class="accordion">
+          <summary>Are flights included in the price?</summary>
+          <p>Domestic packages do not include flights unless mentioned. We can add flights or train tickets on request.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ============ INQUIRY FORM ============ -->
+    <section class="section section-alt" id="inquiry" aria-labelledby="inq-title">
+      <div class="container inquiry-layout">
+
+        <div class="inquiry-info">
+          <h2 id="inq-title">Plan Your Dream Trip</h2>
+          <p>Share a few details and our travel expert will contact you within 24 hours with the best offer.</p>
+          <ul class="contact-list">
+            <li>&#128222; <a href="tel:+919876543210">+91 98765 43210</a></li>
+            <li>&#9993; <a href="mailto:hello@wanderlytravels.example">hello@wanderlytravels.example</a></li>
+            <li>&#128205; 12 MG Road, Bengaluru, India</li>
+            <li>&#128339; Mon &ndash; Sat, 9 AM &ndash; 7 PM</li>
+          </ul>
+        </div>
+
+        <form class="inquiry-form card" action="#" method="post">
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" placeholder="e.g. Riya Patel" required>
+            </div>
+            <div class="field">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="phone">Phone *</label>
+              <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+            </div>
+            <div class="field">
+              <label for="destination">Destination *</label>
+              <select id="destination" name="destination" required>
+                <option value="">-- Choose a package --</option>
+                <option>Magical Manali</option>
+                <option>Sunny Goa Escape</option>
+                <option>Kerala Backwaters</option>
+                <option>Royal Rajasthan</option>
+                <option>Leh Ladakh Ride</option>
+                <option>Beautiful Bali</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="date">Travel Date</label>
+              <input type="date" id="date" name="date">
+            </div>
+            <div class="field">
+              <label for="people">Number of Travellers</label>
+              <input type="number" id="people" name="people" min="1" max="20" value="2">
+            </div>
+          </div>
+
+          <fieldset class="radio-group">
+            <legend>Trip Style</legend>
+            <label><input type="radio" name="style" value="family" checked> Family</label>
+            <label><input type="radio" name="style" value="couple"> Couple</label>
+            <label><input type="radio" name="style" value="friends"> Friends</label>
+            <label><input type="radio" name="style" value="solo"> Solo</label>
+          </fieldset>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us about your plans, budget or special requests..."></textarea>
+          </div>
+
+          <label class="check"><input type="checkbox" required> I agree to be contacted about my inquiry. *</label>
+
+          <button class="btn btn-block" type="submit">Send Inquiry</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section aria-label="About Wanderly Travels">
+        <a class="brand brand-light" href="#home">
+          <img src="images/logo.svg" alt="Wanderly Travels logo" width="40" height="40">
+          <span>Wanderly Travels</span>
+        </a>
+        <p>Making travel simple, affordable and memorable since 2015.</p>
+      </section>
+
+      <nav aria-label="Footer navigation">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#itinerary">Itinerary</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <section aria-label="Contact details">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><a href="mailto:hello@wanderlytravels.example">hello@wanderlytravels.example</a></li>
+          <li>12 MG Road, Bengaluru</li>
+        </ul>
+      </section>
+
+      <section aria-label="Social media">
+        <h3>Follow Us</h3>
+        <ul class="social">
+          <li>
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.5-3.2h-3.2V8.7c0-.9.4-1.7 1.8-1.7h1.5V4.2S15.5 4 14.3 4C11.8 4 10.2 5.5 10.2 8.4v2.4H7.5V14h2.7v8z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="Twitter / X">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.200 5 12 5 12 5s-6.200 0-7.800.4A2.500 2.500 0 0 0 2.400 7.200C2 8.800 2 12 2 12s0 3.200.4 4.800a2.500 2.500 0 0 0 1.800 1.800C5.800 19 12 19 12 19s6.200 0 7.800-.4a2.500 2.500 0 0 0 1.800-1.800c.4-1.600.4-4.800.4-4.800s0-3.200-.4-4.800zM10 15V9l5.200 3z"/></svg>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <p class="copyright">&copy; 2026 Wanderly Travels. All rights reserved. | Made as a first-year Web Development capstone project.</p>
+  </footer>
+
+</body>
+</html>
